@@ -1,0 +1,7 @@
+{
+  "name": "techlearn",
+  "version": "2.0.0",
+  "private": true,
+  "description": "Tech Learn coaching website: static site in public/, serverless API in api/",
+  "engines": { "node": "22.x" }
+}
